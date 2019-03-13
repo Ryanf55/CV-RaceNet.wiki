@@ -12,3 +12,6 @@ Figure 2: Basic SolidWorks model of box internals
 
 ![Figure 3: Physical picture of the MVP showing the power panel](https://github.com/Ryanf55/CV-RaceNet/blob/master/Images/physical%20box%20diagram.jpg?raw=true)
 Figure 3: Physical picture of the MVP showing the power panel
+
+![Figure 4: Physical picture of the video panel's BNC locking connectors](https://github.com/Ryanf55/CV-RaceNet/blob/master/Images/video_panel_yellow.jpg?raw=true)
+Figure 4: Physical picture of the video panel's BNC locking connectors
